@@ -1,3 +1,5 @@
+> **Moved:** merged into [lexifina/united-states-new-york-law](https://github.com/lexifina/united-states-new-york-law) as one dated history (same paths). This repository is archived.
+
 # New York City law
 
 This repository contains 462 City adopted-rule instruments and two labelled historical copies: 6,106 Administrative Code sections in 31 title groups, and 627 Charter sections in 70 chapter groups. Each Code or Charter section has its own file. The rule instruments carry the effective dates stated by the City. A separate selected collection records 328 numbered Local Laws enacted after the historical snapshot, preserving the native text of each enacted PDF and its source-backed enactment and effective dates.
